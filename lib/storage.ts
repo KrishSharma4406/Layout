@@ -4,20 +4,20 @@ import { Candidate } from '@/types/candidate';
 let candidates: Candidate[] = [
   {
     id: '1',
-    name: 'John Doe',
-    email: 'john.doe@example.com',
+    name: 'Krish Kumar',
+    email: 'krish@example.com',
     role: 'Frontend Developer',
   },
   {
     id: '2',
-    name: 'Jane Smith',
-    email: 'jane.smith@example.com',
+    name: 'Kush',
+    email: 'kush@example.com',
     role: 'Backend Developer',
   },
   {
     id: '3',
-    name: 'Mike Johnson',
-    email: 'mike.johnson@example.com',
+    name: 'Naman',
+    email: 'naman@example.com',
     role: 'Full Stack Developer',
   },
 ];

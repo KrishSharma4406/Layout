@@ -105,7 +105,7 @@ export default function CandidateForm({
                 ? 'border-red-500 focus:ring-red-500'
                 : 'border-gray-300 focus:ring-blue-500'
             }`}
-            placeholder="John Doe"
+            placeholder="Krish"
           />
           {errors.name && (
             <p className="mt-1 text-sm text-red-600">{errors.name}</p>
@@ -131,7 +131,7 @@ export default function CandidateForm({
                 ? 'border-red-500 focus:ring-red-500'
                 : 'border-gray-300 focus:ring-blue-500'
             }`}
-            placeholder="john.doe@example.com"
+            placeholder="krish@example.com"
           />
           {errors.email && (
             <p className="mt-1 text-sm text-red-600">{errors.email}</p>

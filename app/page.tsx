@@ -119,7 +119,6 @@ export default function Home() {
           </p>
         </div>
 
-        {/* Alert Messages */}
         {error && (
           <div className="mb-6 p-4 bg-red-50 border border-red-200 rounded-lg">
             <p className="text-red-800 text-sm font-medium">{error}</p>
@@ -132,7 +131,6 @@ export default function Home() {
           </div>
         )}
 
-        {/* Add Candidate Form */}
         <div className="bg-white rounded-lg shadow-md p-6 mb-8">
           <h2 className="text-2xl font-semibold text-gray-800 mb-4">
             Add New Candidate
@@ -143,7 +141,6 @@ export default function Home() {
           />
         </div>
 
-        {/* Candidates List */}
         <div className="bg-white rounded-lg shadow-md p-6">
           <div className="flex items-center justify-between mb-4">
             <h2 className="text-2xl font-semibold text-gray-800">

@@ -4,7 +4,7 @@ A modern, full-featured CRUD application built with Next.js 15, TypeScript, and 
 
 ![Candidate Management System](https://img.shields.io/badge/Next.js-15-black) ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-3-38bdf8)
 
-## 🚀 Features
+## Features
 
 - **Create** - Add new candidates with comprehensive form validation
 - **Read** - View all candidates in a clean, responsive table layout
@@ -15,18 +15,18 @@ A modern, full-featured CRUD application built with Next.js 15, TypeScript, and 
 - **Type Safety** - Full TypeScript support for better development experience
 - **API Routes** - RESTful API endpoints using Next.js App Router
 
-## 📋 Requirements Met
+## Requirements Met
 
-✅ Next.js with App Router  
-✅ TypeScript integration  
-✅ CRUD functionality (Create, Read, Delete)  
-✅ Form validation  
-✅ Clean folder structure  
-✅ Reusable components  
-✅ Tailwind CSS styling  
-✅ API routes for data management  
+✅ Next.js with App Router
+✅ TypeScript integration
+✅ CRUD functionality (Create, Read, Delete)
+✅ Form validation
+✅ Clean folder structure
+✅ Reusable components
+✅ Tailwind CSS styling
+✅ API routes for data management
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Framework**: Next.js 15 (App Router)
 - **Language**: TypeScript
@@ -35,7 +35,7 @@ A modern, full-featured CRUD application built with Next.js 15, TypeScript, and 
 - **Data Storage**: In-memory (API routes)
 - **Form Handling**: React hooks with custom validation
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 candidate-management/
@@ -56,7 +56,7 @@ candidate-management/
 └── README.md
 ```
 
-## 🚦 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -91,7 +91,7 @@ npm run build
 npm start
 ```
 
-## 🎯 Usage
+## Usage
 
 ### Adding a Candidate
 
@@ -125,7 +125,7 @@ Delete a candidate by ID
 - **Query Param**: `id` (string)
 - **Response**: Success message
 
-## ✨ Features in Detail
+## Features in Detail
 
 ### Form Validation
 - Real-time validation feedback
@@ -149,7 +149,7 @@ Delete a candidate by ID
 - Proper error handling
 - ESLint configuration
 
-## 🌐 Deployment
+## Deployment
 
 ### Deploy to Vercel (Recommended)
 
@@ -168,7 +168,7 @@ Delete a candidate by ID
 4. Build command: `npm run build`
 5. Publish directory: `.next`
 
-## 🧪 Future Enhancements
+## Future Enhancements
 
 - [ ] Edit candidate functionality
 - [ ] Search and filter capabilities
@@ -179,17 +179,17 @@ Delete a candidate by ID
 - [ ] Authentication and authorization
 - [ ] Unit and integration tests
 
-## 📝 Notes
+## Notes
 
 - Data is stored in-memory and will reset on server restart
 - For production use, integrate a database (PostgreSQL, MongoDB, etc.)
 - Consider adding server-side validation for production
 
-## 👨‍💻 Author
+## Author
 
 Built as part of the Next.js internship assessment
 
-## 📄 License
+## License
 
 This project is open source and available under the MIT License.
 
